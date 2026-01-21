@@ -1,73 +1,131 @@
-# React + TypeScript + Vite
+Educador Digital — Front-end
+🧠 Sobre o projeto
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+O Educador Digital é uma aplicação web desenvolvida para auxiliar professores na criação, organização e visualização de materiais pedagógicos, com foco em Cultura Digital e alinhamento à BNCC.
 
-Currently, two official plugins are available:
+Este repositório contém exclusivamente o front-end da aplicação, desenvolvido para o Hackathon, com uma interface moderna, intuitiva e preparada para futura integração com um backend e serviços de Inteligência Artificial.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🎯 Objetivo do Front-end
 
-## React Compiler
+O front-end tem como objetivo:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Oferecer uma experiência simples e intuitiva para professores
 
-## Expanding the ESLint configuration
+Permitir a criação de disciplinas com nome livre e etapa/ano
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+Organizar unidades de ensino (aulas) dentro das disciplinas
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+Simular a geração de materiais educacionais (plano de aula, atividades e slides)
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+Servir como base sólida para integração futura com IA e backend
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+🧩 Funcionalidades atuais
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+📊 Dashboard
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+Visão geral das disciplinas
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+Ação rápida para criação de aulas
+
+Histórico recente de materiais
+
+📘 Disciplinas
+
+Criar disciplina com nome personalizado
+
+Definir etapa (Fundamental) e ano/série
+
+Listar disciplinas criadas
+
+📄 Unidades (Aulas)
+
+Criar unidades dentro de uma disciplina
+
+Selecionar quais materiais serão gerados
+
+Visualizar os materiais gerados (simulação)
+
+🔀 Navegação SPA
+
+Navegação fluida entre páginas sem recarregar a aplicação
+
+🛠️ Tecnologias utilizadas
+
+Este front-end foi desenvolvido utilizando:
+
+React
+
+TypeScript
+
+Vite (ambiente de desenvolvimento)
+
+React Router DOM (roteamento)
+
+Tailwind CSS (estilização)
+
+Context API (preparado para estado global)
+
+localStorage (persistência temporária de dados)
+
+🏗️ Estrutura do projeto
+src/
+├── componentes/     # Componentes reutilizáveis (cards, header, etc)
+├── paginas/         # Páginas da aplicação
+├── rotas/           # Configuração de rotas (React Router)
+├── contextos/       # Contextos globais (estado)
+├── App.tsx          # Componente principal
+├── main.tsx         # Ponto de entrada
+
+
+A arquitetura foi pensada para facilitar:
+
+Manutenção
+
+Escalabilidade
+
+Integração futura com backend e IA
+
+💻 Como rodar o projeto localmente
+Pré-requisitos
+
+Node.js (versão 18 ou superior)
+
+npm ou yarn
+
+Passo a passo
+# Instalar dependências
+npm install
+
+# Rodar o projeto em ambiente de desenvolvimento
+npm run dev
+
+
+Após isso, acesse no navegador o endereço exibido no terminal, normalmente:
+
+http://localhost:5173
+
+🚀 Próximos passos planejados
+
+Integração com backend
+
+Persistência real de dados (API + banco)
+
+Integração com Inteligência Artificial
+
+Geração real de planos de aula, atividades e slides
+
+Autenticação de usuários
+
+Novas funcionalidades pedagógicas
+
+🏁 Considerações finais
+
+Este front-end foi desenvolvido como parte de um projeto de hackathon, priorizando clareza, usabilidade e alinhamento com os requisitos do desafio.
+
+Ele está pronto para:
+
+Demonstração
+
+Evolução técnica
+
+Integração com serviços externos
