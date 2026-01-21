@@ -1,131 +1,96 @@
-Educador Digital — Front-end
-🧠 Sobre o projeto
+# 📚 Educador Digital — Front-end
 
-O Educador Digital é uma aplicação web desenvolvida para auxiliar professores na criação, organização e visualização de materiais pedagógicos, com foco em Cultura Digital e alinhamento à BNCC.
+## 🧠 Visão Geral
 
-Este repositório contém exclusivamente o front-end da aplicação, desenvolvido para o Hackathon, com uma interface moderna, intuitiva e preparada para futura integração com um backend e serviços de Inteligência Artificial.
+O **Educador Digital** é uma aplicação web desenvolvida para auxiliar **professores do Ensino Fundamental** na **criação, organização e visualização de materiais pedagógicos**, com foco em **Cultura Digital**, alinhado à **BNCC**.
 
-🎯 Objetivo do Front-end
+Este repositório contém o **front-end da aplicação**, desenvolvido durante um **Hackathon**, com uma interface moderna, intuitiva e preparada para integração futura com **backend** e **Inteligência Artificial**.
 
-O front-end tem como objetivo:
+---
 
-Oferecer uma experiência simples e intuitiva para professores
+## 🎯 Objetivo do Projeto
 
-Permitir a criação de disciplinas com nome livre e etapa/ano
+O Educador Digital tem como objetivo:
 
-Organizar unidades de ensino (aulas) dentro das disciplinas
+- Facilitar a **organização pedagógica** do professor  
+- Permitir a **criação de disciplinas e unidades de ensino**
+- Apoiar o planejamento de aulas alinhadas à **BNCC**
+- Simular a **geração de materiais educacionais com IA**
+- Servir como base para evolução com backend e serviços inteligentes  
 
-Simular a geração de materiais educacionais (plano de aula, atividades e slides)
+---
 
-Servir como base sólida para integração futura com IA e backend
+## 🧩 Funcionalidades Implementadas (Front-end)
 
-🧩 Funcionalidades atuais
+### 📊 Dashboard
+- Visão geral das disciplinas cadastradas
+- Card de **Ação Rápida** para criação de aulas
+- Histórico recente de materiais gerados (simulado)
 
-📊 Dashboard
+### 📘 Disciplinas
+- Criação de disciplina com **nome livre**
+- Definição de **etapa de ensino** (ex: Fundamental I ou II)
+- Seleção de **ano/série** (ex: 5º Ano)
+- Listagem de disciplinas no dashboard
 
-Visão geral das disciplinas
+### 📄 Unidades (Aulas)
+- Criação de unidades dentro das disciplinas
+- Seleção de materiais a serem gerados:
+  - Plano de aula
+  - Atividade avaliativa
+  - Slides de apoio
+- Visualização da unidade criada (simulação)
 
-Ação rápida para criação de aulas
+### 🔀 Navegação
+- Navegação fluida no padrão **SPA (Single Page Application)**
+- Rotas bem definidas para disciplinas e unidades
 
-Histórico recente de materiais
+---
 
-📘 Disciplinas
+## 🛠️ Tecnologias Utilizadas
 
-Criar disciplina com nome personalizado
+- **React**
+- **TypeScript**
+- **Vite**
+- **React Router DOM**
+- **Tailwind CSS**
+- **Context API** (estrutura preparada)
+- **localStorage** (persistência temporária de dados)
 
-Definir etapa (Fundamental) e ano/série
+---
 
-Listar disciplinas criadas
+## 🏗️ Arquitetura do Front-end
 
-📄 Unidades (Aulas)
+A aplicação segue uma arquitetura simples, clara e escalável:
 
-Criar unidades dentro de uma disciplina
-
-Selecionar quais materiais serão gerados
-
-Visualizar os materiais gerados (simulação)
-
-🔀 Navegação SPA
-
-Navegação fluida entre páginas sem recarregar a aplicação
-
-🛠️ Tecnologias utilizadas
-
-Este front-end foi desenvolvido utilizando:
-
-React
-
-TypeScript
-
-Vite (ambiente de desenvolvimento)
-
-React Router DOM (roteamento)
-
-Tailwind CSS (estilização)
-
-Context API (preparado para estado global)
-
-localStorage (persistência temporária de dados)
-
-🏗️ Estrutura do projeto
+```txt
 src/
-├── componentes/     # Componentes reutilizáveis (cards, header, etc)
+├── componentes/     # Componentes reutilizáveis
 ├── paginas/         # Páginas da aplicação
-├── rotas/           # Configuração de rotas (React Router)
-├── contextos/       # Contextos globais (estado)
+├── rotas/           # Configuração de rotas
+├── contextos/       # Contextos globais
 ├── App.tsx          # Componente principal
 ├── main.tsx         # Ponto de entrada
-
-
-A arquitetura foi pensada para facilitar:
+Essa organização facilita:
 
 Manutenção
 
-Escalabilidade
+Evolução do projeto
 
-Integração futura com backend e IA
+Integração com backend futuramente
 
-💻 Como rodar o projeto localmente
+💻 Como Executar o Projeto Localmente
 Pré-requisitos
-
 Node.js (versão 18 ou superior)
 
 npm ou yarn
 
-Passo a passo
-# Instalar dependências
+Passos para execução:
+
 npm install
 
-# Rodar o projeto em ambiente de desenvolvimento
 npm run dev
 
-
-Após isso, acesse no navegador o endereço exibido no terminal, normalmente:
+Após isso, o projeto estará disponível em:
 
 http://localhost:5173
-
-🚀 Próximos passos planejados
-
-Integração com backend
-
-Persistência real de dados (API + banco)
-
-Integração com Inteligência Artificial
-
-Geração real de planos de aula, atividades e slides
-
-Autenticação de usuários
-
-Novas funcionalidades pedagógicas
-
-🏁 Considerações finais
-
-Este front-end foi desenvolvido como parte de um projeto de hackathon, priorizando clareza, usabilidade e alinhamento com os requisitos do desafio.
-
-Ele está pronto para:
-
-Demonstração
-
-Evolução técnica
-
-Integração com serviços externos
